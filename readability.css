@@ -1,0 +1,199 @@
+/* Larger supporting type keeps the editorial hierarchy while making details easy to scan. */
+.wordmark-name,
+.site-nav a,
+.header-cta,
+.text-link,
+.button {
+  font-size: 14px;
+}
+
+.eyebrow,
+.section-kicker,
+.project-overline,
+.tool-index,
+.current-tag,
+.job-date,
+.visual-topline,
+.visual-foot,
+.visual-index,
+.art-label {
+  font-size: 11px;
+}
+
+.hero-lede {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.hero-meta {
+  font-size: 12px;
+}
+
+.strip-inner span {
+  font-size: 10px;
+}
+
+.about-text p,
+.section-heading > p,
+.projects-intro > p,
+.toolkit-heading > p {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.about-facts span {
+  font-size: 12px;
+}
+
+.job-date {
+  font-size: 10px;
+}
+
+.company {
+  font-size: 14px;
+}
+
+.job li {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.job-tags span,
+.project-stack span {
+  font-size: 11px;
+}
+
+.project-content p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.project-overline {
+  font-size: 9px;
+}
+
+.tool-group h3 {
+  font-size: 15px;
+}
+
+.tool-group p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.education h3 {
+  font-size: 17px;
+}
+
+.education p {
+  font-size: 13px;
+}
+
+.contact-main p {
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.contact-links,
+.site-footer {
+  font-size: 12px;
+}
+
+.site-footer a:last-child {
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .hero-lede,
+  .about-text p,
+  .section-heading > p,
+  .projects-intro > p,
+  .toolkit-heading > p {
+    font-size: 16px;
+  }
+
+  .job li {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 680px) {
+  .wordmark-name,
+  .site-nav a,
+  .header-cta,
+  .text-link,
+  .button {
+    font-size: 13px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+  }
+
+  .section-kicker {
+    font-size: 10px;
+  }
+
+  .hero-lede,
+  .about-text p,
+  .section-heading > p,
+  .projects-intro > p,
+  .toolkit-heading > p,
+  .contact-main p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .hero-meta {
+    font-size: 11px;
+  }
+
+  .strip-inner span {
+    font-size: 11px;
+  }
+
+  .about-facts span {
+    font-size: 11px;
+  }
+
+  .job-date {
+    font-size: 10px;
+  }
+
+  .company {
+    font-size: 13px;
+  }
+
+  .job li,
+  .project-content p {
+    font-size: 14px;
+  }
+
+  .job-tags span,
+  .project-stack span {
+    font-size: 11px;
+  }
+
+  .tool-group h3 {
+    font-size: 14px;
+  }
+
+  .tool-group p {
+    font-size: 13px;
+  }
+
+  .education h3 {
+    font-size: 15px;
+  }
+
+  .education p,
+  .contact-links,
+  .site-footer {
+    font-size: 11px;
+  }
+
+  .project-overline,
+  .current-tag {
+    font-size: 10px;
+  }
+}

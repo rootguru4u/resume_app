@@ -1,0 +1,91 @@
+.portrait-visual {
+  isolation: isolate;
+  background: #15281f;
+}
+
+.portrait-visual::before {
+  display: none;
+}
+
+.portrait-visual::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(13, 28, 22, .28), transparent 32%, transparent 48%, rgba(11, 27, 20, .84));
+  content: "";
+}
+
+.portrait-image {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.portrait-topline {
+  position: absolute;
+  z-index: 1;
+  top: 19px;
+  right: 22px;
+  left: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #fff;
+  font: 500 8px var(--mono);
+  letter-spacing: .08em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, .45);
+}
+
+.portrait-caption {
+  position: absolute;
+  z-index: 1;
+  right: 24px;
+  bottom: 25px;
+  left: 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+}
+
+.portrait-kicker {
+  margin-bottom: 10px;
+  color: #d4f2b0;
+  font: 500 8px var(--mono);
+  letter-spacing: .13em;
+}
+
+.portrait-caption strong {
+  font: 600 clamp(23px, 3.1vw, 35px)/1.08 var(--display);
+  letter-spacing: -.045em;
+}
+
+.portrait-years {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, .82);
+  font: 8px var(--mono);
+  letter-spacing: .08em;
+}
+
+@media (max-width: 680px) {
+  .portrait-topline {
+    top: 15px;
+    right: 15px;
+    left: 15px;
+    font-size: 7px;
+  }
+
+  .portrait-caption {
+    right: 17px;
+    bottom: 19px;
+    left: 18px;
+  }
+
+  .portrait-caption strong {
+    font-size: clamp(25px, 7.2vw, 34px);
+  }
+}
