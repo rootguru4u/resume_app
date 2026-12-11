@@ -1,26 +1,31 @@
-# Shyam Dudhbhate — Portfolio
+# Shyamsundar Dudhbhate — SRE Portfolio
 
-A responsive, static portfolio for Shyam Dudhbhate, focused on cloud operations, site reliability, production support, and incident response.
+A responsive, static portfolio for site reliability, cloud operations, observability, automation, and incident response. It uses the existing HTML/CSS/JavaScript project structure and requires no package installation or build step.
 
 ## Run locally
 
-From this directory, run:
+From this directory, start the built-in Python web server:
 
 ```sh
 python3 -m http.server 8080
 ```
 
-Then open [http://localhost:8080](http://localhost:8080).
+Open [http://localhost:8080](http://localhost:8080). If port 8080 is already in use, choose another port, for example `python3 -m http.server 8081`.
 
-The site uses plain HTML, CSS, and JavaScript, so it does not need a package install or build step. Google Fonts load when the browser has an internet connection; the page falls back to system fonts otherwise.
+## Update portfolio content
 
-## Publish
+- Edit the hero, terminal transcript, dashboard labels, case studies, project cards, experience timeline, skills, education, and contact links in `index.html`.
+- Edit layout, colors, responsive breakpoints, focus states, and motion in `styles.css`; final hero, readability, and project-evidence refinements are in `portfolio-refinements.css`.
+- Edit terminal panel styling in `portrait.css` and its responsive/reference refinements in `styles.css`; shared type defaults are in `readability.css`.
+- Edit mobile navigation, case-study filters, the fictional dashboard sample data and filter calculations, active navigation, and reveal behavior in `script.js`.
+- Replace the resume PDF, portrait, AWS GameDay award photo, or social-cover images in `assets/`, keeping the referenced filenames or updating their paths in `index.html`.
 
-Upload the files and the `assets` directory to a static web host, then point `resumeready.co.in` to that host using the DNS values it provides. DNS has not been configured by this project.
+## Content and privacy notes
 
-## Content notes
-
-- Career history, contact links, skills, and project descriptions were taken from the supplied resumes.
-- The downloadable resume is the supplied `resume_jan27.pdf` copy.
-- The supplied portrait is stored in `assets/Shyam-Dudhbhate-Portrait.png` and used in the hero section.
-- No performance metrics were added where the resumes contained a placeholder asking for a result.
+- Career history and skills are based on `assets/Shyam-Dudhbhate-Resume.pdf`.
+- QueueGuard details are generalized from the available Dev workflow notes. The portfolio states that purge is disabled and the current Dev flow is dry-run only; it does not publish internal deployment identifiers, secrets, logs, or network details.
+- The New Relic signal diagram is explicitly illustrative and contains no production telemetry or internal application names.
+- Dashboard status categories, signal shapes, relative latency bars, and activity patterns are illustrative only. The page does not show fabricated uptime, latency, MTTR, or throughput figures.
+- The S3 project describes an access-frequency review and owner feedback. It makes no savings or performance claim.
+- The incident knowledge assistant is labeled as a prototype and is not shown as a production service.
+- Certifications are omitted because none are listed in the supplied resume.

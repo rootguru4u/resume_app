@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">S3 storage access review</title>
+  <desc id="desc">AWS storage insights are grouped by access frequency, bucket owners provide input through a shared Google Form, and requirements are recorded in project documentation. No savings are claimed.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#75c5b9"/></marker></defs>
+  <rect width="1120" height="300" rx="18" fill="#142b3d"/>
+  <g font-family="Arial, sans-serif">
+    <g fill="#1b394d" stroke="#3b5969" stroke-width="2"><rect x="30" y="64" width="230" height="112" rx="11"/><rect x="310" y="64" width="230" height="112" rx="11"/><rect x="590" y="64" width="230" height="112" rx="11"/><rect x="870" y="64" width="220" height="112" rx="11"/></g>
+    <g fill="none" stroke="#75c5b9" stroke-width="3" marker-end="url(#arrow)"><path d="M260 120h42"/><path d="M540 120h42"/><path d="M820 120h42"/></g>
+    <g font-size="14" font-weight="700" fill="#75c5b9"><text x="52" y="94">01 / INSPECT</text><text x="332" y="94">02 / GROUP</text><text x="612" y="94">03 / ASK</text><text x="892" y="94">04 / RECORD</text></g>
+    <g font-size="18" font-weight="700" fill="#f0f5f6"><text x="52" y="127">AWS insights</text><text x="332" y="127">Access frequency</text><text x="612" y="127">Owner feedback</text><text x="892" y="127">PRD / TRD</text></g>
+    <g font-size="14" fill="#bdcbd1"><text x="52" y="151">Storage review input</text><text x="332" y="151">Sorted by use pattern</text><text x="612" y="151">Shared Google Form</text><text x="892" y="151">Requirements captured</text></g>
+    <rect x="30" y="219" width="1060" height="45" rx="9" fill="#18364a" stroke="#355263" stroke-width="2"/><text x="52" y="247" fill="#d1dfe3" font-size="15">Review process documented · owner opinions collected · savings were not measured</text>
+  </g>
+</svg>

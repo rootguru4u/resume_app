@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">New Relic alert investigation flow</title>
+  <desc id="desc">Three sanitized signal paths—script errors, application transaction 5XX responses, and microservice 5XX logs—feed NRQL alert conditions, enriched investigation context, and responder triage. No production telemetry is shown.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#75c5b9"/></marker></defs>
+  <rect width="1200" height="390" rx="20" fill="#142b3d"/>
+  <g font-family="Arial, sans-serif">
+    <g fill="#1b394d" stroke="#3b5969" stroke-width="2"><rect x="35" y="48" width="350" height="70" rx="11"/><rect x="425" y="48" width="350" height="70" rx="11"/><rect x="815" y="48" width="350" height="70" rx="11"/></g>
+    <g font-size="18" font-weight="700" fill="#e7eff1"><text x="60" y="91">Script errors</text><text x="450" y="91">Application transaction 5XX</text><text x="840" y="91">Microservice 5XX logs</text></g>
+    <g fill="none" stroke="#75c5b9" stroke-width="3" marker-end="url(#arrow)"><path d="M210 118v52h340v27"/><path d="M600 118v79"/><path d="M990 118v52H650v27"/><path d="M695 233h62"/><path d="M953 233h62"/></g>
+    <g fill="#1b394d" stroke="#3b5969" stroke-width="2"><rect x="425" y="197" width="270" height="74" rx="11"/><rect x="757" y="197" width="196" height="74" rx="11"/><rect x="1015" y="197" width="150" height="74" rx="11"/></g>
+    <g font-size="14" font-weight="700" fill="#75c5b9"><text x="449" y="222">DETECT</text><text x="781" y="222">INVESTIGATE</text><text x="1039" y="222">RESPONDER</text></g>
+    <g font-size="18" font-weight="700" fill="#f0f5f6"><text x="449" y="249">NRQL alert conditions</text><text x="781" y="249">Enriched context</text><text x="1039" y="249">Triage</text></g>
+    <rect x="35" y="314" width="1130" height="45" rx="9" fill="#18364a" stroke="#355263" stroke-width="2"/>
+    <text x="55" y="342" fill="#9fd2c9" font-size="15" font-weight="700">CONTEXT EXAMPLES</text><text x="252" y="342" fill="#d1dfe3" font-size="15">Response code · host alias · transaction · method · path · masked site/session values</text>
+    <text x="1165" y="382" text-anchor="end" fill="#b4c6cd" font-size="13">Illustrative flow · no production telemetry</text>
+  </g>
+</svg>
